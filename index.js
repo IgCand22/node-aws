@@ -1,0 +1,14 @@
+const express = require('express');
+const app = express();
+
+app.get('/', (req, res) => {
+    res.send("<h1>Olá Mundo!</h1>")
+})
+
+app.listen(3000, (err) => {
+    if(err){
+        console.log(err)
+    } else {
+        console.log("Aplicação rodando")
+    }
+});
